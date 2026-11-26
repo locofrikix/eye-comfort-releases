@@ -1,2 +1,2 @@
 # eye-comfort-releases
-Releases of Eye Comfort app
+Downloads for Eye Comfort
